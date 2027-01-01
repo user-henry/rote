@@ -1,0 +1,10 @@
+[package]
+name = "rote-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rote 的算法内核：内容无关事件 → 骨架化序列挖掘 → 配方编译 → 保守执行"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

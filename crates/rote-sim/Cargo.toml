@@ -1,0 +1,9 @@
+[package]
+name = "rote-sim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rote 的评估工具：在合成观测上复现挖掘质量"
+
+[dependencies]
+rote-core = { path = "../rote-core" }
